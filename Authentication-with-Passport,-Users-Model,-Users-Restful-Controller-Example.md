@@ -536,3 +536,5 @@ Open http://localhost:3000/users and create a new user.
 
 Open http://localhost:3000/login and test your credentials,  if everything goes well it will redirect you to '/'.
 
+
+**Download the code for this example here [https://github.com/sgarza/testo](https://github.com/sgarza/testo)**
