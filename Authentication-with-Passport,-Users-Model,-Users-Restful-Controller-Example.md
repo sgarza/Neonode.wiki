@@ -86,7 +86,7 @@ You can check your database to se if the Users table and knex_migrations table w
     # cp config/config-example.js config/config.js
 
 
-To something like this:
+Enable Redis, Passport, set a sessionKey and the sessionSecret. It should look something like this:
 
 ```javascript
     var config = {
@@ -521,7 +521,11 @@ Edit the LoginController to add the route and method to handle the request from 
 
 Run webpack to compile the assets:
 
-    # webpack -d 
+    # webpack -d
+
+Be sure that redis is running
+
+    # redis-server
 
 Start the server
 
