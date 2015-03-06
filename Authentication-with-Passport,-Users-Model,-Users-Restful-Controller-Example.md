@@ -242,7 +242,7 @@ Edit *./models/User.js*
 ```
 
 
-#### Crate the Users Restful Controller
+#### Create the Users Restful Controller
 
     # neonode --create controller
     
