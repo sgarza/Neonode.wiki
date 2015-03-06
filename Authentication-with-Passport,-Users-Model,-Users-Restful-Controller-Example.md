@@ -130,11 +130,11 @@ Edit *./models/User.js*
       validations : {
         email : {
           email : {
-            message : 'El email no es valido.'
+            message : 'Invalid email.'
           },
           length : {
             maximum : 255,
-            tooLong : 'El email debe ser de %{count} caracteres maximo.'
+            tooLong : "Email can't have more than %{count} characters."
           }
         }
       },
