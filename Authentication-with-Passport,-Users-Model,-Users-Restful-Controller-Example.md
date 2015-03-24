@@ -519,17 +519,13 @@ Edit the LoginController to add the route and method to handle the request from 
 
 #### Run the app
 
-Run webpack to compile the assets:
-
-    # webpack -d
-
 Be sure that redis is running
 
     # redis-server
 
 Start the server
 
-    node bin/server.js
+    npm start
 
 
 Open http://localhost:3000/users and create a new user.
