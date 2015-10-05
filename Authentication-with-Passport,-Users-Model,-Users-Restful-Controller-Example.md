@@ -1,3 +1,26 @@
+# Deprecated
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+
+
+
+
+
+
+
+
+
 Authentication with Passport, Users Model, Users Restful Controller Example
 ------------------------------------------------------------------------
 
